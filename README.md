@@ -29,6 +29,17 @@ For example:
 
 Each plugin's own README documents its prerequisites and usage.
 
+## Updating
+
+```
+claude plugin marketplace update farzai-labs
+claude plugin update <plugin>@farzai-labs
+```
+
+Update the marketplace first — the installer compares against your local
+marketplace clone, so updating the plugin first reports "already installed"
+against a stale snapshot. Restart the session to apply.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Each plugin carries its own license in its

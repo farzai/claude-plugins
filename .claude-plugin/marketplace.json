@@ -12,7 +12,7 @@
         "source": "github",
         "repo": "parsilver/visualization"
       },
-      "description": "Render diagrams and charts to PNG/SVG locally — mingrammer/diagrams, Mermaid, matplotlib, Graphviz, and PlantUML — with delivery to GitHub issues and PRs, Claude responses, docs, and local files."
+      "description": "Render diagrams and charts to PNG/SVG for GitHub issues, Claude Code responses, docs, and local files."
     },
     {
       "name": "argus-mode",
