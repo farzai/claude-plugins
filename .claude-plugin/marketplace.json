@@ -1,0 +1,26 @@
+{
+  "name": "farzai-labs",
+  "owner": {
+    "name": "parsilver",
+    "url": "https://github.com/parsilver"
+  },
+  "description": "Claude Code plugins by parsilver — one marketplace for every farzai-labs plugin.",
+  "plugins": [
+    {
+      "name": "visualization",
+      "source": {
+        "source": "github",
+        "repo": "parsilver/visualization"
+      },
+      "description": "Render diagrams and charts to PNG/SVG locally — mingrammer/diagrams, Mermaid, matplotlib, Graphviz, and PlantUML — with delivery to GitHub issues and PRs, Claude responses, docs, and local files."
+    },
+    {
+      "name": "argus-mode",
+      "source": {
+        "source": "github",
+        "repo": "parsilver/argus-mode"
+      },
+      "description": "Staged engineering pipeline with independent quality gates — plan review, TDD execution, 6-dimension code review. Fable/Opus lead via /argus-mode:run; Sonnet/Haiku lead with opus oracle checkpoints via /argus-mode:consult."
+    }
+  ]
+}
